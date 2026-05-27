@@ -34,11 +34,18 @@ export function useSwipe({ onSwipeLeft, onSwipeRight, minDelta = 50 }: UseSwipeO
       else onSwipeRight?.()
     }
 
+    const onCancel = () => {
+      startXRef.current = null
+      startYRef.current = null
+    }
+
     window.addEventListener('pointerdown', onDown)
     window.addEventListener('pointerup', onUp)
+    window.addEventListener('pointercancel', onCancel)
     return () => {
       window.removeEventListener('pointerdown', onDown)
       window.removeEventListener('pointerup', onUp)
+      window.removeEventListener('pointercancel', onCancel)
     }
   }, [onSwipeLeft, onSwipeRight, minDelta])
 }

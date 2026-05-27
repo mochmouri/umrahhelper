@@ -1,3 +1,4 @@
+import { useRef } from 'react'
 import { useUmrah, getSaiMetrics } from '../context/UmrahContext'
 import { DuaBlock } from '../components/DuaBlock'
 import { MetricsCard } from '../components/MetricsCard'
@@ -8,6 +9,13 @@ export function Stage4Sai() {
   const { state, dispatch, goToStage } = useUmrah()
   const S = getStrings(state.isArabic)
   const { saiStarted, currentRound } = state
+  const lastDispatchedRound = useRef(-1)
+
+  const handleCompleteRound = () => {
+    if (lastDispatchedRound.current === currentRound) return
+    lastDispatchedRound.current = currentRound
+    dispatch({ type: 'COMPLETE_ROUND' })
+  }
 
   const saiComplete = currentRound === 8
   const { metrics, total, average } = getSaiMetrics(state)
@@ -131,7 +139,7 @@ export function Stage4Sai() {
           {/* 5. Complete round */}
           <div className="border-t border-parchment-dark pt-5">
             <button
-              onClick={() => dispatch({ type: 'COMPLETE_ROUND' })}
+              onClick={handleCompleteRound}
               className="w-full py-4 bg-ink text-parchment font-sans text-sm tracking-widest uppercase hover:bg-ink-light transition-colors"
             >
               {S.completeRoundButton(currentRound)}

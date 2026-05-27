@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useUmrah, getTawafMetrics } from '../context/UmrahContext'
 import { ChecklistItem } from '../components/ChecklistItem'
 import { DuaBlock } from '../components/DuaBlock'
@@ -14,6 +14,7 @@ export function Stage3Tawaf() {
 
   const [showLapDhikr, setShowLapDhikr] = useState(false)
   const [maqamChecked, setMaqamChecked] = useState(false)
+  const lastDispatchedLap = useRef(-1)
 
   // Reset collapsible dhikr on lap change
   useEffect(() => {
@@ -222,7 +223,11 @@ export function Stage3Tawaf() {
               </p>
             )}
             <button
-              onClick={() => dispatch({ type: 'COMPLETE_LAP' })}
+              onClick={() => {
+                if (lastDispatchedLap.current === currentLap) return
+                lastDispatchedLap.current = currentLap
+                dispatch({ type: 'COMPLETE_LAP' })
+              }}
               disabled={!lapReady}
               className={`w-full py-4 bg-ink text-parchment font-sans text-sm tracking-widest uppercase transition-colors ${lapReady ? 'hover:bg-ink-light' : 'cursor-not-allowed'}`}
               style={lapReady ? undefined : { opacity: 0.35 }}

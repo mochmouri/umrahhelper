@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useReducer, useEffect } from 'react'
+import React, { createContext, useCallback, useContext, useReducer, useEffect } from 'react'
 
 // Stages: 0=Welcome, 1=BeforeMiqat, 2=AtMiqat, 3=Tawaf, 4=Sai, 5=Tahleel
 export type Stage = 0 | 1 | 2 | 3 | 4 | 5
@@ -211,9 +211,9 @@ export function UmrahProvider({ children }: { children: React.ReactNode }) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
   }, [state])
 
-  const goToStage = (stage: Stage) => {
+  const goToStage = useCallback((stage: Stage) => {
     dispatch({ type: 'SET_STAGE', payload: stage })
-  }
+  }, [])
 
   return (
     <UmrahContext.Provider value={{ state, dispatch, goToStage }}>
