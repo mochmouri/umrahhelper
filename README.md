@@ -1,76 +1,73 @@
-# Testing Link
-https://mochmouri.github.io/umrahhelper/
+# عُمرتي — Umrati
 
-# React + TypeScript + Vite
+A step-by-step Umrah companion for iOS and the web, built by a Muslim for Muslims.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live web app:** https://mochmouri.github.io/umrahhelper/
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it does
 
-## React Compiler
+Umrati guides you through every ritual of Umrah in order:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Miqat Prep** — Ihram rules, dos & don'ts
+2. **At the Miqat** — Niyyah, Talbiyah, entering the Masjid
+3. **Tawaf** — 7-lap tracker with timing, Black Stone and Yemeni corner checkpoints, lap-specific adhkar, Idtiba' reminder for men
+4. **Sa'i** — 7-round tracker with timing, Safa/Marwa duas, jogging reminder for men
+5. **Tahleel** — Hair cutting instructions, Ihram lifted
 
-## Expanding the ESLint configuration
+**Additional features:**
+- Bilingual Arabic / English — follows device language automatically
+- Full Umrah history with per-lap and per-round breakdowns
+- Works completely offline
+- No account, no sign-up, no data collected
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Tech stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+| Layer | Technology |
+|-------|-----------|
+| Web app | React 19, TypeScript, Vite, Tailwind CSS |
+| iOS app | SwiftUI, iOS 17+ |
+| Deployment | GitHub Pages (`gh-pages` branch) |
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+## Development
+
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Build and deploy to GitHub Pages:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
+npx gh-pages -d dist --repo git@github.com:mochmouri/umrahhelper.git
 ```
+
+---
+
+## Project structure
+
+```
+src/
+  stages/       # Stage0–Stage5 screen components
+  views/        # About, Adhkar, History views
+  context/      # UmrahContext — global state and reducer
+  data/         # strings.ts (bilingual), duas.ts, adhkar.ts
+  components/   # Shared UI components
+ios/
+  UmrahHelper/  # SwiftUI iOS app (mirrors web features)
+public/
+  privacy.html  # Privacy policy
+```
+
+---
+
+## Privacy
+
+The app stores all data locally on-device. No tracking, no analytics.
+See the full policy at: https://mochmouri.github.io/umrahhelper/privacy.html

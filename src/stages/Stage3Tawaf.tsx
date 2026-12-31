@@ -156,7 +156,22 @@ export function Stage3Tawaf() {
             </div>
           </div>
 
-          {/* 3. Yemeni corner instruction + checkbox */}
+          {/* 3. Idtiba' tip — men only, laps 1–3 */}
+          {currentLap <= 3 && (
+            <div
+              className="mb-5"
+              style={{ borderInlineStartWidth: '2px', borderInlineStartStyle: 'solid', borderInlineStartColor: 'var(--color-gold)', paddingInlineStart: '0.75rem' }}
+            >
+              <p className="font-sans text-[9px] text-gold uppercase tracking-widest mb-1">
+                {S.idtibaTitle}
+              </p>
+              <p className="font-sans text-xs text-ink-light leading-relaxed">
+                {S.idtibaBody}
+              </p>
+            </div>
+          )}
+
+          {/* 4. Yemeni corner instruction + checkbox */}
           <div
             className="mb-2"
             style={{ borderInlineStartWidth: '2px', borderInlineStartStyle: 'solid', borderInlineStartColor: 'var(--color-gold)', paddingInlineStart: '0.75rem' }}

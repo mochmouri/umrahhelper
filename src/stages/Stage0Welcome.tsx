@@ -30,7 +30,7 @@ export function Stage0Welcome() {
             dir="rtl"
             className="font-arabic text-5xl leading-loose text-ink text-center"
           >
-            دَلِيلُ الْعُمْرَة
+            عُمرتي
           </h1>
           <p className="font-serif text-lg italic text-ink-light">
             {S.welcomeSubtitle}

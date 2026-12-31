@@ -176,13 +176,14 @@ export interface Strings {
   // Share
   shareCopied: string
 
+  // Stage 3 — Idtiba' tip
+  idtibaTitle: string
+  idtibaBody: string
+
   // About tab
   tabAbout: string
   aboutIntroTitle: string
   aboutIntroBody: string
-  aboutFreeTitle: string
-  aboutFreeBody: string
-  aboutDonateButton: string
   aboutShareTitle: string
   aboutShareBody: string
   aboutShareButton: string
@@ -480,11 +481,11 @@ export function getStrings(isArabic: boolean): Strings {
     aboutIntroBody: isArabic
       ? 'هذا التطبيق من عمل مسلم يرغب في البقاء مجهول الهوية، دافعه الوحيد مساعدة إخوانه وأخواته المسلمين على أداء عمرتهم بيُسر وطمأنينة. لا نجمع أي بيانات، ولا يتطلب التطبيق أي تسجيل، ويعمل بالكامل دون اتصال بالإنترنت — لأن آخر ما تحتاج إليه وأنت في الحرم أن تقلق بشأن الإشارة. نسأل الله أن يتقبّل منّا ومنكم.'
       : 'This app is the work of an individual Muslim who wishes to remain anonymous, motivated simply by a desire to help fellow Muslims have a clear, calm, and focused Umrah. There is no data collected, no account required, and it works fully offline — because the last thing you need while standing in the Haram is to worry about your signal. May Allah accept from all of us.',
-    aboutFreeTitle: isArabic ? 'هذا التطبيق مجاني' : 'Free, always',
-    aboutFreeBody: isArabic
-      ? 'هذا التطبيق مجاني وسيبقى كذلك ما دام قائمًا. إن أعانك على أداء عمرتك، يمكنك دعم تطويره من هنا:'
-      : 'This app is free and always will be. If it helped your Umrah, you are welcome to support its development:',
-    aboutDonateButton: isArabic ? 'ادعم التطبيق' : 'Support the app',
+    idtibaTitle: isArabic ? 'سنة الاضطباع — للرجال (الأشواط ١–٣)' : "IDTIBA' — MEN ONLY (LAPS 1–3)",
+    idtibaBody: isArabic
+      ? 'أدر رداءك تحت إبطك الأيمن وألقِ طرفيه على كتفك الأيسر، بحيث يبقى كتفك الأيمن مكشوفًا. هذه سنة في الأشواط الثلاثة الأولى. أعد الرداء إلى وضعه الطبيعي قبل صلاة ركعتي المقام.'
+      : "Drape your upper Ihram garment (rida') under your right armpit and over your left shoulder, leaving your right shoulder bare. This is Sunnah for the first 3 laps only. Return the rida' to its normal position before the two raka'ah at Maqam Ibrahim.",
+
     aboutShareTitle: isArabic ? 'شارك التطبيق' : 'Share the app',
     aboutShareBody: isArabic
       ? 'هل تعرف شخصًا يخطط لأداء العمرة؟ شاركه التطبيق.'

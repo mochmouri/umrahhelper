@@ -37,7 +37,11 @@ final class UmrahState {
     var saiComplete: Bool { currentRound == 8 }
 
     init() {
-        isArabic   = UserDefaults.standard.bool(forKey: "isArabic")
+        if UserDefaults.standard.object(forKey: "isArabic") != nil {
+            isArabic = UserDefaults.standard.bool(forKey: "isArabic")
+        } else {
+            isArabic = Locale.current.language.languageCode?.identifier == "ar"
+        }
         isDarkMode = UserDefaults.standard.bool(forKey: "isDarkMode")
         let ts     = UserDefaults.standard.double(forKey: "textScale")
         textScale  = ts > 0 ? ts : 1.0

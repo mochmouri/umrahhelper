@@ -1,10 +1,7 @@
 import SwiftUI
 
-// ── Replace these with your real URLs ────────────────────────────────────────
-private let donationURL   = URL(string: "https://buy.stripe.com/eVq9AT6003aAbj2fCs1oI00")!
 private let appURL        = URL(string: "https://mochmouri.github.io/umrahhelper/")!
 private let formspreeURL  = URL(string: "https://formspree.io/f/xrerwzle")!
-// ─────────────────────────────────────────────────────────────────────────────
 
 enum MessageType: String, CaseIterable {
     case question, correction, general
@@ -46,32 +43,6 @@ struct AboutView: View {
                     .foregroundColor(.inkLight)
                     .lineSpacing(3)
                     .padding(.bottom, 32)
-
-                divider
-
-                // ── Free / Donate ──────────────────────────────────────────
-                Text(S.aboutFreeTitle)
-                    .font(.system(size: 20 * CGFloat(ts), weight: .semibold, design: .serif))
-                    .foregroundColor(.ink)
-                    .padding(.bottom, 10)
-
-                Text(S.aboutFreeBody)
-                    .font(.system(size: 13 * CGFloat(ts)))
-                    .foregroundColor(.inkLight)
-                    .lineSpacing(3)
-                    .padding(.bottom, 16)
-
-                Link(destination: donationURL) {
-                    Text(S.aboutDonateButton)
-                        .font(.system(size: 12 * CGFloat(ts), weight: .regular))
-                        .foregroundColor(.gold)
-                        .tracking(2)
-                        .textCase(.uppercase)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 12)
-                        .overlay(Rectangle().stroke(Color.gold, lineWidth: 1))
-                }
-                .padding(.bottom, 32)
 
                 divider
 

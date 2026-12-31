@@ -148,7 +148,26 @@ struct Stage3Tawaf: View {
         .overlay(Rectangle().stroke(Color.parchmentDark, lineWidth: 1))
         .padding(.bottom, 20)
 
-        // 2. Yemeni corner instruction + checkbox
+        // 2b. Idtiba' tip — men only, laps 1–3
+        if state.currentLap <= 3 {
+            HStack(alignment: .top, spacing: 0) {
+                Rectangle().fill(Color.gold).frame(width: 2)
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(S.idtibaTitle)
+                        .font(.system(size: 9 * CGFloat(ts), weight: .regular))
+                        .foregroundColor(.gold)
+                        .tracking(2)
+                    Text(S.idtibaBody)
+                        .font(.system(size: 12 * CGFloat(ts)))
+                        .foregroundColor(.inkLight)
+                        .lineSpacing(3)
+                }
+                .padding(.leading, 12)
+            }
+            .padding(.bottom, 20)
+        }
+
+        // 3. Yemeni corner instruction + checkbox
         HStack(alignment: .top, spacing: 0) {
             Rectangle().fill(Color.gold).frame(width: 2)
             VStack(alignment: .leading, spacing: 6) {

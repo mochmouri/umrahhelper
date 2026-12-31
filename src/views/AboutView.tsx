@@ -2,8 +2,6 @@ import { useState } from 'react'
 import { useUmrah } from '../context/UmrahContext'
 import { getStrings } from '../data/strings'
 
-// ── Replace these with your real URLs ────────────────────────────────────────
-const DONATION_URL = 'https://buy.stripe.com/eVq9AT6003aAbj2fCs1oI00'
 const APP_URL = 'https://mochmouri.github.io/umrahhelper/'
 const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xrerwzle'
 // ─────────────────────────────────────────────────────────────────────────────
@@ -24,7 +22,7 @@ export function AboutView() {
 
   const handleShare = async () => {
     if (navigator.share) {
-      try { await navigator.share({ title: 'Umrah Guide', url: APP_URL }) } catch { /* cancelled */ }
+      try { await navigator.share({ title: 'Umrati', url: APP_URL }) } catch { /* cancelled */ }
     } else {
       await navigator.clipboard.writeText(APP_URL)
       setShareCopied(true)
@@ -73,26 +71,6 @@ export function AboutView() {
       <section className="mb-10">
         <h2 className="font-serif text-xl text-ink mb-3">{S.aboutIntroTitle}</h2>
         <p className="font-sans text-sm text-ink-light leading-relaxed">{S.aboutIntroBody}</p>
-      </section>
-
-      <div className="flex items-center gap-3 mb-10">
-        <div className="flex-1 h-px bg-parchment-dark" />
-        <span className="text-gold">✦</span>
-        <div className="flex-1 h-px bg-parchment-dark" />
-      </div>
-
-      {/* ── Free / Donation ── */}
-      <section className="mb-10">
-        <h2 className="font-serif text-xl text-ink mb-3">{S.aboutFreeTitle}</h2>
-        <p className="font-sans text-sm text-ink-light leading-relaxed mb-5">{S.aboutFreeBody}</p>
-        <a
-          href={DONATION_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block w-full text-center py-3 border border-gold text-gold font-sans text-sm tracking-widest uppercase hover:bg-gold/10 transition-colors"
-        >
-          {S.aboutDonateButton}
-        </a>
       </section>
 
       <div className="flex items-center gap-3 mb-10">

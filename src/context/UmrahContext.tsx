@@ -187,6 +187,7 @@ export function UmrahProvider({ children }: { children: React.ReactNode }) {
   const [state, dispatch] = useReducer(reducer, initialState, (init) => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY)
+      const systemArabic = navigator.language.startsWith('ar')
       if (saved) {
         const parsed = JSON.parse(saved) as UmrahState
         // Migrate missing fields from older saves
@@ -196,12 +197,12 @@ export function UmrahProvider({ children }: { children: React.ReactNode }) {
           yemeniCornerChecked: parsed.yemeniCornerChecked ?? false,
           blackStonePassChecked: parsed.blackStonePassChecked ?? false,
           history: parsed.history ?? [],
-          isArabic: parsed.isArabic ?? false,
+          isArabic: parsed.isArabic ?? systemArabic,
           isDarkMode: parsed.isDarkMode ?? false,
           textScale: parsed.textScale ?? 1.0,
         }
       }
-      return init
+      return { ...init, isArabic: systemArabic }
     } catch {
       return init
     }
