@@ -1,5 +1,6 @@
 import SwiftUI
 
+// TODO: replace with App Store URL once approved — https://apps.apple.com/app/id[ID]
 private let appURL        = URL(string: "https://mochmouri.github.io/umrahhelper/")!
 private let formspreeURL  = URL(string: "https://formspree.io/f/xrerwzle")!
 
