@@ -217,8 +217,8 @@ export function getStrings(isArabic: boolean): Strings {
       ? 'دليلٌ خطوةً بخطوةٍ لأداء عمرتك'
       : 'A step-by-step companion for your Umrah',
     welcomeBody: isArabic
-      ? 'العمرة هي الحجّ الأصغر إلى مكة المكرمة؛ وهي عبادة تطوّعية يمكن أداؤها في أي وقت من العام. وعلى الرغم من أنها أقصر من الحج، إلا أنها تحمل ثقلًا روحيًا عظيمًا، وفرصةً نفيسة للتجديد والتقرّب إلى الله. يرشدك هذا الدليل خلال كل خطوة — من لبس الإحرام حتى قصّ الشعر — ليبقى قلبك في العبادة لا في اللوجستيات.'
-      : "Umrah is the lesser pilgrimage to Makkah — a voluntary act of worship that may be performed at any time of the year. Though shorter than Hajj, it carries immense spiritual weight and is a profound opportunity for renewal and closeness to Allah. This guide walks you through every step, from putting on Ihram to the final cut of the hair, so your heart can remain in worship rather than in logistics.",
+      ? 'العمرة هي الحجّ الأصغر إلى مكة المكرمة؛ وهي عبادة تطوّعية يمكن أداؤها في أي وقت من العام. وعلى الرغم من أنها أقصر من الحج، إلا أنها تحمل ثقلًا روحيًا عظيمًا، وفرصةً نفيسة للتجديد والتقرّب إلى الله. يرشدك هذا الدليل خلال كل خطوة، من لبس الإحرام حتى قصّ الشعر، ليبقى قلبك في العبادة لا في اللوجستيات.'
+      : "Umrah is the lesser pilgrimage to Makkah, a voluntary act of worship that may be performed at any time of the year. Though shorter than Hajj, it carries immense spiritual weight and a profound opportunity for renewal and closeness to Allah. This guide walks you through every step, from putting on Ihram to the final cut of the hair, so your heart can remain in worship rather than in logistics.",
     welcomeTrustNote: isArabic
       ? 'يعمل دون اتصال بالإنترنت · بلا تسجيل · لا نجمع أي بيانات'
       : 'Works offline · No sign-up · No data collected',
@@ -250,27 +250,27 @@ export function getStrings(isArabic: boolean): Strings {
     dosAndDonts: isArabic ? [
       { text: 'الاغتسال (الغسل الكامل للجسم) قبل الإحرام', isDo: true },
       { text: "للرجال: إزار ورداء أبيضان غير مخيطين. يمكن استخدام حزام لتثبيتهما.", isDo: true },
-      { text: 'للنساء: ملابس محتشمة وفضفاضة — بأي لون', isDo: true },
+      { text: 'للنساء: ملابس محتشمة وفضفاضة (بأي لون)', isDo: true },
       { text: 'النيّة عند الوصول إلى الميقات', isDo: true },
-      { text: 'قصّ الأظافر وتقليم الشعر قبل الإحرام — لا يجوز بعد النيّة', isDo: true },
-      { text: 'لا عطر ولا منتجات معطّرة — بعد النيّة', isDo: false },
-      { text: 'للرجال: لا ملابس مخيطة — بعد النيّة', isDo: false },
-      { text: 'للرجال: لا غطاء للرأس — بعد النيّة', isDo: false },
-      { text: 'لا قصّ ولا نتف ولا حلق للشعر أو الأظافر — بعد النيّة', isDo: false },
-      { text: 'لا علاقات زوجية — بعد النيّة', isDo: false },
+      { text: 'قصّ الأظافر وتقليم الشعر قبل الإحرام (لا يجوز بعد النيّة)', isDo: true },
+      { text: 'لا عطر ولا منتجات معطّرة (بعد النيّة)', isDo: false },
+      { text: 'للرجال: لا ملابس مخيطة (بعد النيّة)', isDo: false },
+      { text: 'للرجال: لا غطاء للرأس (بعد النيّة)', isDo: false },
+      { text: 'لا قصّ ولا نتف ولا حلق للشعر أو الأظافر (بعد النيّة)', isDo: false },
+      { text: 'لا علاقات زوجية (بعد النيّة)', isDo: false },
       { text: 'لا جدال ولا قتال ولا سبّ ولا فحش في القول.', isDo: false },
       { text: 'لا صيد ولا إيذاء للحيوانات. غير أن قتل الحيوانات الضارة (كالأفاعي والعقارب) جائز.', isDo: false },
     ] : [
       { text: 'Make Ghusl (full body wash) before entering Ihram', isDo: true },
       { text: "Men: wear two white unstitched sheets (izaar + rida'). A belt can be used to secure them.", isDo: true },
-      { text: 'Women: wear modest, loose clothing — any colour', isDo: true },
+      { text: 'Women: wear modest, loose clothing (any colour)', isDo: true },
       { text: 'Make your Niyyah when you reach the Miqat', isDo: true },
-      { text: 'Clip nails and trim hair before — not permissible after Niyyah', isDo: true },
-      { text: 'No perfume or scented products — after Niyyah', isDo: false },
-      { text: 'Men: no stitched clothing — after Niyyah', isDo: false },
-      { text: 'Men: no head covering — after Niyyah', isDo: false },
-      { text: 'No cutting/plucking/shaving of hair or nails — after Niyyah', isDo: false },
-      { text: 'No sexual relations — after Niyyah', isDo: false },
+      { text: 'Clip nails and trim hair beforehand (not permissible after Niyyah)', isDo: true },
+      { text: 'No perfume or scented products (after Niyyah)', isDo: false },
+      { text: 'Men: no stitched clothing (after Niyyah)', isDo: false },
+      { text: 'Men: no head covering (after Niyyah)', isDo: false },
+      { text: 'No cutting/plucking/shaving of hair or nails (after Niyyah)', isDo: false },
+      { text: 'No sexual relations (after Niyyah)', isDo: false },
       { text: 'No arguing, fighting, cursing, or using foul language.', isDo: false },
       { text: 'No hunting or disturbing wildlife. However, killing harmful animals (like snakes/scorpions) is allowed.', isDo: false },
     ],
@@ -282,18 +282,18 @@ export function getStrings(isArabic: boolean): Strings {
     stage2Number: isArabic ? 'المرحلة ٢' : 'Stage 2',
     stage2Title: isArabic ? 'عند الميقات' : 'At the Miqat',
     stage2Subtitle: isArabic ? 'بعد النيّة تبدأ أحكام الإحرام.' : 'The moment you make Niyyah, Ihram begins.',
-    niyyahTitle: isArabic ? 'النيّة' : 'Niyyah — The Intention',
+    niyyahTitle: isArabic ? 'النيّة' : 'Niyyah: The Intention',
     niyyahBody: isArabic
       ? 'استقبل القبلة إن أمكن، وارتدِ ثياب الإحرام إن لم تكن قد لبستها، ثم اعقد النيّة في قلبك أو انطق بها.'
       : 'Face the Qibla (if possible), put on your Ihram garments if not already wearing them, and make this intention with your heart or say it aloud.',
-    niyyahNoteArabic: 'لهذه الصيغة من النيّة فائدة خاصة: إذا حال مانعٌ من إتمام العمرة — كالمرض أو العجز المالي أو الحيض أو أي طارئ آخر — جاز للمُحرِم التحلّل دون أن يلزمه هدي الإحصار أو فدية.',
-    niyyahNotePre: 'There are several forms of declaring your intention. The benefit of this particular form is that if an obstacle prevents completion — such as illness, lack of funds, menstruation for women, or any other emergency — the person in Ihram may exit their Ihram and is not required to offer the sacrifice due for being prevented (',
+    niyyahNoteArabic: 'لهذه الصيغة من النيّة فائدة خاصة: إذا حال مانعٌ من إتمام العمرة (كالمرض أو العجز المالي أو الحيض أو أي طارئ آخر) جاز للمُحرِم التحلّل دون أن يلزمه هدي الإحصار أو فدية.',
+    niyyahNotePre: 'There are several forms of declaring your intention. The benefit of this particular form is that if an obstacle prevents completion (such as illness, lack of funds, menstruation for women, or any other emergency), the person in Ihram may exit their Ihram and is not required to offer the sacrifice due for being prevented (',
     niyyahNoteItalic: 'hady al-iḥṣār',
     niyyahNotePost: '), nor any expiatory sacrifice.',
     talbiyahTitle: isArabic ? 'التلبية' : 'Talbiyah',
     talbiyahBody: isArabic
-      ? 'ابدأ بالتلبية فور الإحرام. واستمرّ في ترديدها — بصوت عالٍ للرجال، وبصوت خافت للنساء — حتى تبدأ بالطواف.'
-      : 'Begin reciting the Talbiyah immediately after Niyyah. Continue reciting it — loudly for men, softly for women — until you begin Tawaf.',
+      ? 'ابدأ بالتلبية فور الإحرام. واستمرّ في ترديدها (بصوت عالٍ للرجال، وبصوت خافت للنساء) حتى تبدأ بالطواف.'
+      : 'Begin reciting the Talbiyah immediately after Niyyah. Continue reciting it (loudly for men, softly for women) until you begin Tawaf.',
     talbiyahStarted: isArabic ? '✓  بدأتُ بالتلبية' : '✓  I have started reciting',
     talbiyahMarkStarted: isArabic ? 'سجّل البداية' : 'Mark as started',
     mosqueTitle: isArabic ? 'دخول المسجد الحرام' : 'Entering Al-Masjid Al-Haraam',
@@ -301,7 +301,7 @@ export function getStrings(isArabic: boolean): Strings {
     mosqueBold: isArabic ? 'اليمنى أولًا' : 'right foot first',
     mosquePost: isArabic
       ? '. قل هذا الدعاء عند الدخول. وحين ترى الكعبة للمرة الأولى، قِف وادعُ, فهذه لحظة إجابة الدعاء.'
-      : ". Say this dua as you step inside. When you first see the Ka'bah, pause — this is a moment when duas are answered.",
+      : ". Say this dua as you step inside. When you first see the Ka'bah, pause: this is a moment when duas are answered.",
     proceedToTawaf: isArabic ? 'متابعة إلى الطواف →' : 'PROCEED TO TAWAF →',
 
     stage3Number: isArabic ? 'المرحلة ٣' : 'Stage 3',
@@ -349,7 +349,7 @@ export function getStrings(isArabic: boolean): Strings {
     tawafAdhkarNote: isArabic
       ? 'هذه أذكار مستحبة. يمكنك أيضًا تلاوة القرآن الكريم، أو الدعاء، أو قول أي ذكر تشاء.'
       : "These are recommended adhkar. You may also recite Quran, make personal du'a, or say any dhikr you wish.",
-    tawafCompleteMessage: isArabic ? 'اكتمل الطواف — تقبّل الله.' : 'Tawaf complete — may Allah accept it.',
+    tawafCompleteMessage: isArabic ? 'اكتمل الطواف. تقبّل الله.' : 'Tawaf complete. May Allah accept it.',
     tawafTimesTitle: isArabic ? 'أوقات الطواف' : 'Tawaf times',
     lapLabel: (i: number) => isArabic ? `الشوط ${n(i + 1)}` : `Lap ${i + 1}`,
     maqamSunnahNote: isArabic
@@ -361,7 +361,7 @@ export function getStrings(isArabic: boolean): Strings {
     maqamTitle: isArabic ? 'مقام إبراهيم' : 'Maqam Ibrahim',
     maqamBody: isArabic
       ? 'صلِّ ركعتين خلف مقام إبراهيم أو في أي مكان خلفه إن كان مزدحمًا.'
-      : "Pray two raka'ah behind Maqam Ibrahim — or anywhere behind it if it is crowded.",
+      : "Pray two raka'ah behind Maqam Ibrahim, or anywhere behind it if it is crowded.",
     raka1Pre: isArabic ? 'الركعة الأولى: الفاتحة، ثم' : "First raka'ah: Al-Fatiha, then",
     raka1Surah: isArabic ? 'سورة الكافرون (١٠٩)' : 'Al-Kafirun (109)',
     raka2Pre: isArabic ? 'الركعة الثانية: الفاتحة، ثم' : "Second raka'ah: Al-Fatiha, then",
@@ -389,16 +389,16 @@ export function getStrings(isArabic: boolean): Strings {
          'Safa → Marwa', 'Marwa → Safa', 'Safa → Marwa'],
     endpointLabels: isArabic
       ? ['وصلتَ إلى المروة.', 'عدتَ إلى الصفا.', 'وصلتَ إلى المروة.', 'عدتَ إلى الصفا.',
-         'وصلتَ إلى المروة.', 'عدتَ إلى الصفا.', 'وصلتَ إلى المروة — اكتمل السعي.']
+         'وصلتَ إلى المروة.', 'عدتَ إلى الصفا.', 'وصلتَ إلى المروة. اكتمل السعي.']
       : ['You have reached Marwa.', 'You have returned to Safa.', 'You have reached Marwa.', 'You have returned to Safa.',
-         'You have reached Marwa.', 'You have returned to Safa.', 'You have reached Marwa — Saʿi is complete.'],
+         'You have reached Marwa.', 'You have returned to Safa.', 'You have reached Marwa. Saʿi is complete.'],
     atCurrentEndpoint: isArabic ? 'عند نقطتك الحالية' : 'AT YOUR CURRENT ENDPOINT',
     endpointDhikrBody: isArabic ? ' استقبل القبلة وردّد (×٣): ' : ' Face the Ka\'bah and recite (×3):',
     completeRoundButton: (x: number) => isArabic ? `إتمام الشوط ${n(x)}` : `COMPLETE ROUND ${x}`,
     saiWuduNote: isArabic
       ? "يجوز السعي على غير طهارة، غير أن الطهارة مستحبة إذ قد ترغب في صلاة نوافل."
       : "Being in a state of Wudu' is not required for Sa'i, but is recommended as you may wish to pray optional prayers.",
-    saiCompleteMessage: isArabic ? 'اكتمل السعي — تقبّل الله.' : "Saʿi complete — may Allah accept it.",
+    saiCompleteMessage: isArabic ? 'اكتمل السعي. تقبّل الله.' : "Saʿi complete. May Allah accept it.",
     saiTimesTitle: isArabic ? 'أوقات السعي' : "Saʿi times",
     roundLabel: (i: number) => isArabic ? `الشوط ${n(i + 1)}` : `Round ${i + 1}`,
     proceedToTahleel: isArabic ? 'متابعة إلى التحلّل →' : 'PROCEED TO TAHLEEL →',
@@ -407,13 +407,13 @@ export function getStrings(isArabic: boolean): Strings {
       : "You may recite Quran, make personal du'a, or say any dhikr you wish while completing each round.",
     saiJoggingNote: isArabic
       ? 'ابحث عن الأضواء الخضراء على سقف المسعى. يُستحب للرجال الهرولة بينها في كل شوط. هذه سنة نبوية فقد أمر النبي ﷺ أصحابه بالإسراع هنا إظهارًا للقوة.'
-      : "Look for the green lights on top of the Mas'aa — men are encouraged to jog between them in every round. This is Sunnah: the Prophet ﷺ instructed the Companions to hasten here to show their strength.",
+      : "Look for the green lights on top of the Mas'aa. Men are encouraged to jog between them in every round. This is Sunnah: the Prophet ﷺ instructed the Companions to hasten here to show their strength.",
 
     stage5Number: isArabic ? 'المرحلة ٥' : 'Stage 5',
     stage5Title: isArabic ? 'التحلّل' : 'Tahleel',
     stage5Subtitle: isArabic
-      ? 'المرحلة الأخيرة — قصّ الشعر — هكذا يتم التحلل من الإحرام.'
-      : 'The final act — cutting the hair — marks the end of Ihram.',
+      ? 'المرحلة الأخيرة: قصّ الشعر. هكذا يتم التحلل من الإحرام.'
+      : 'The final act: cutting the hair marks the end of Ihram.',
     hairCuttingTitle: isArabic ? 'قصّ الشعر' : 'Hair cutting',
     menLabel: isArabic ? 'رجال' : 'Men',
     menText: isArabic
@@ -434,8 +434,8 @@ export function getStrings(isArabic: boolean): Strings {
     tawafLabel: isArabic ? 'الطواف' : 'Tawaf',
     saiLabel: isArabic ? 'السعي' : 'Saʿi',
     totalUmrahLabel: isArabic ? 'إجمالي العمرة' : 'Total Umrah',
-    tawafLapBreakdown: isArabic ? 'الطواف — تفاصيل الأشواط' : 'Tawaf — lap breakdown',
-    saiRoundBreakdown: isArabic ? 'السعي — تفاصيل الأشواط' : "Saʿi — round breakdown",
+    tawafLapBreakdown: isArabic ? 'الطواف: تفاصيل الأشواط' : 'Tawaf: lap breakdown',
+    saiRoundBreakdown: isArabic ? 'السعي: تفاصيل الأشواط' : "Saʿi: round breakdown",
     shareSummary: isArabic ? 'مشاركة الملخّص' : 'SHARE SUMMARY',
     startOverButton: isArabic ? 'البدء من جديد' : 'START OVER',
     startOverTitle: isArabic ? 'البدء من جديد؟' : 'Start over?',
@@ -479,9 +479,9 @@ export function getStrings(isArabic: boolean): Strings {
     tabAbout: isArabic ? 'عن التطبيق' : 'About',
     aboutIntroTitle: isArabic ? 'عن هذا التطبيق' : 'About this app',
     aboutIntroBody: isArabic
-      ? 'هذا التطبيق من عمل مسلم يرغب في البقاء مجهول الهوية، دافعه الوحيد مساعدة إخوانه وأخواته المسلمين على أداء عمرتهم بيُسر وطمأنينة. لا نجمع أي بيانات، ولا يتطلب التطبيق أي تسجيل، ويعمل بالكامل دون اتصال بالإنترنت — لأن آخر ما تحتاج إليه وأنت في الحرم أن تقلق بشأن الإشارة. نسأل الله أن يتقبّل منّا ومنكم.'
-      : 'This app is the work of an individual Muslim who wishes to remain anonymous, motivated simply by a desire to help fellow Muslims have a clear, calm, and focused Umrah. There is no data collected, no account required, and it works fully offline — because the last thing you need while standing in the Haram is to worry about your signal. May Allah accept from all of us.',
-    idtibaTitle: isArabic ? 'سنة الاضطباع — للرجال (الأشواط ١–٣)' : "IDTIBA' — MEN ONLY (LAPS 1–3)",
+      ? 'هذا التطبيق من عمل مسلم يرغب في البقاء مجهول الهوية، دافعه الوحيد مساعدة إخوانه وأخواته المسلمين على أداء عمرتهم بيُسر وطمأنينة. لا نجمع أي بيانات، ولا يتطلب التطبيق أي تسجيل، ويعمل بالكامل دون اتصال بالإنترنت، لأن آخر ما تحتاج إليه وأنت في الحرم أن تقلق بشأن الإشارة. نسأل الله أن يتقبّل منّا ومنكم.'
+      : 'This app is the work of an individual Muslim who wishes to remain anonymous, motivated simply by a desire to help fellow Muslims have a clear, calm, and focused Umrah. There is no data collected, no account required, and it works fully offline, because the last thing you need while standing in the Haram is to worry about your signal. May Allah accept from all of us.',
+    idtibaTitle: isArabic ? 'سنة الاضطباع للرجال (الأشواط ١–٣)' : "IDTIBA': MEN ONLY (LAPS 1–3)",
     idtibaBody: isArabic
       ? 'أدر رداءك تحت إبطك الأيمن وألقِ طرفيه على كتفك الأيسر، بحيث يبقى كتفك الأيمن مكشوفًا. هذه سنة في الأشواط الثلاثة الأولى. أعد الرداء إلى وضعه الطبيعي قبل صلاة ركعتي المقام.'
       : "Drape your upper Ihram garment (rida') under your right armpit and over your left shoulder, leaving your right shoulder bare. This is Sunnah for the first 3 laps only. Return the rida' to its normal position before the two raka'ah at Maqam Ibrahim.",
@@ -507,7 +507,7 @@ export function getStrings(isArabic: boolean): Strings {
     aboutContactSending: isArabic ? 'جارٍ الإرسال…' : 'Sending…',
     aboutContactSuccess: isArabic
       ? 'شكرًا! وصلتنا رسالتك.'
-      : 'Thank you — your message has been received.',
+      : 'Thank you. Your message has been received.',
     aboutContactError: isArabic
       ? 'حدث خطأ. يرجى المحاولة مرة أخرى.'
       : 'Something went wrong. Please try again.',

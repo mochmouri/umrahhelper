@@ -14,8 +14,8 @@ struct AppStrings {
         : "A step-by-step companion for your Umrah"
     }
     var welcomeBody: String { isArabic
-        ? "العمرة هي الحجّ الأصغر إلى مكة المكرمة؛ وهي عبادة تطوّعية يمكن أداؤها في أي وقت من العام. وعلى الرغم من أنها أقصر من الحج، إلا أنها تحمل ثقلًا روحيًا عظيمًا، وفرصةً نفيسة للتجديد والتقرّب إلى الله. يرشدك هذا الدليل خلال كل خطوة — من لبس الإحرام حتى قصّ الشعر — ليبقى قلبك في العبادة لا في اللوجستيات."
-        : "Umrah is the lesser pilgrimage to Makkah — a voluntary act of worship that may be performed at any time of the year. Though shorter than Hajj, it carries immense spiritual weight and is a profound opportunity for renewal and closeness to Allah. This guide walks you through every step, from putting on Ihram to the final cut of the hair, so your heart can remain in worship rather than in logistics."
+        ? "العمرة هي الحجّ الأصغر إلى مكة المكرمة؛ وهي عبادة تطوّعية يمكن أداؤها في أي وقت من العام. وعلى الرغم من أنها أقصر من الحج، إلا أنها تحمل ثقلًا روحيًا عظيمًا، وفرصةً نفيسة للتجديد والتقرّب إلى الله. يرشدك هذا الدليل خلال كل خطوة، من لبس الإحرام حتى قصّ الشعر، ليبقى قلبك في العبادة لا في اللوجستيات."
+        : "Umrah is the lesser pilgrimage to Makkah, a voluntary act of worship that may be performed at any time of the year. Though shorter than Hajj, it carries immense spiritual weight and is a profound opportunity for renewal and closeness to Allah. This guide walks you through every step, from putting on Ihram to the final cut of the hair, so your heart can remain in worship rather than in logistics."
     }
     var welcomeTrustNote: String { isArabic
         ? "يعمل دون اتصال بالإنترنت · بلا تسجيل · لا نجمع أي بيانات"
@@ -52,27 +52,27 @@ struct AppStrings {
     var dosAndDonts: [(text: String, isDo: Bool)] { isArabic ? [
         ("الاغتسال (الغسل الكامل للجسم) قبل الإحرام", true),
         ("للرجال: إزار ورداء أبيضان غير مخيطين. يمكن استخدام حزام لتثبيتهما.", true),
-        ("للنساء: ملابس محتشمة وفضفاضة — بأي لون", true),
+        ("للنساء: ملابس محتشمة وفضفاضة (بأي لون)", true),
         ("النيّة عند الوصول إلى الميقات", true),
-        ("قصّ الأظافر وتقليم الشعر قبل الإحرام — لا يجوز بعد النيّة", true),
-        ("لا عطر ولا منتجات معطّرة — بعد النيّة", false),
-        ("للرجال: لا ملابس مخيطة — بعد النيّة", false),
-        ("للرجال: لا غطاء للرأس — بعد النيّة", false),
-        ("لا قصّ ولا نتف ولا حلق للشعر أو الأظافر — بعد النيّة", false),
-        ("لا علاقات زوجية — بعد النيّة", false),
+        ("قصّ الأظافر وتقليم الشعر قبل الإحرام (لا يجوز بعد النيّة)", true),
+        ("لا عطر ولا منتجات معطّرة (بعد النيّة)", false),
+        ("للرجال: لا ملابس مخيطة (بعد النيّة)", false),
+        ("للرجال: لا غطاء للرأس (بعد النيّة)", false),
+        ("لا قصّ ولا نتف ولا حلق للشعر أو الأظافر (بعد النيّة)", false),
+        ("لا علاقات زوجية (بعد النيّة)", false),
         ("لا جدال ولا قتال ولا سبّ ولا فحش في القول.", false),
         ("لا صيد ولا إيذاء للحيوانات. غير أن قتل الحيوانات الضارة (كالأفاعي والعقارب) جائز.", false),
     ] : [
         ("Make Ghusl (full body wash) before entering Ihram", true),
         ("Men: wear two white unstitched sheets (izaar + rida'). A belt can be used to secure them.", true),
-        ("Women: wear modest, loose clothing — any colour", true),
+        ("Women: wear modest, loose clothing (any colour)", true),
         ("Make your Niyyah when you reach the Miqat", true),
-        ("Clip nails and trim hair before — not permissible after Niyyah", true),
-        ("No perfume or scented products — after Niyyah", false),
-        ("Men: no stitched clothing — after Niyyah", false),
-        ("Men: no head covering — after Niyyah", false),
-        ("No cutting/plucking/shaving of hair or nails — after Niyyah", false),
-        ("No sexual relations — after Niyyah", false),
+        ("Clip nails and trim hair beforehand (not permissible after Niyyah)", true),
+        ("No perfume or scented products (after Niyyah)", false),
+        ("Men: no stitched clothing (after Niyyah)", false),
+        ("Men: no head covering (after Niyyah)", false),
+        ("No cutting/plucking/shaving of hair or nails (after Niyyah)", false),
+        ("No sexual relations (after Niyyah)", false),
         ("No arguing, fighting, cursing, or using foul language.", false),
         ("No hunting or disturbing wildlife. However, killing harmful animals (like snakes/scorpions) is allowed.", false),
     ]}
@@ -87,21 +87,21 @@ struct AppStrings {
     var stage2Title: String    { isArabic ? "عند الميقات"  : "At the Miqat" }
     var stage2Subtitle: String { isArabic ? "بعد النيّة تبدأ أحكام الإحرام." : "The moment you make Niyyah, Ihram begins." }
 
-    var niyyahTitle: String { isArabic ? "النيّة" : "Niyyah — The Intention" }
+    var niyyahTitle: String { isArabic ? "النيّة" : "Niyyah: The Intention" }
     var niyyahBody: String  { isArabic
         ? "استقبل القبلة إن أمكن، وارتدِ ثياب الإحرام إن لم تكن قد لبستها، ثم اعقد النيّة في قلبك أو انطق بها."
         : "Face the Qibla (if possible), put on your Ihram garments if not already wearing them, and make this intention with your heart or say it aloud."
     }
     // Arabic: one string. English: split around the italic word.
-    var niyyahNoteArabic: String { "لهذه الصيغة من النيّة فائدة خاصة: إذا حال مانعٌ من إتمام العمرة — كالمرض أو العجز المالي أو الحيض أو أي طارئ آخر — جاز للمُحرِم التحلّل دون أن يلزمه هدي الإحصار أو فدية." }
-    var niyyahNotePre: String    { "There are several forms of declaring your intention. The benefit of this particular form is that if an obstacle prevents completion — such as illness, lack of funds, menstruation for women, or any other emergency — the person in Ihram may exit their Ihram and is not required to offer the sacrifice due for being prevented (" }
+    var niyyahNoteArabic: String { "لهذه الصيغة من النيّة فائدة خاصة: إذا حال مانعٌ من إتمام العمرة (كالمرض أو العجز المالي أو الحيض أو أي طارئ آخر) جاز للمُحرِم التحلّل دون أن يلزمه هدي الإحصار أو فدية." }
+    var niyyahNotePre: String    { "There are several forms of declaring your intention. The benefit of this particular form is that if an obstacle prevents completion (such as illness, lack of funds, menstruation for women, or any other emergency), the person in Ihram may exit their Ihram and is not required to offer the sacrifice due for being prevented (" }
     var niyyahNoteItalic: String { "hady al-iḥṣār" }
     var niyyahNotePost: String   { "), nor any expiatory sacrifice." }
 
     var talbiyahTitle: String      { isArabic ? "التلبية" : "Talbiyah" }
     var talbiyahBody: String       { isArabic
-        ? "ابدأ بالتلبية فور الإحرام. واستمرّ في ترديدها — بصوت عالٍ للرجال، وبصوت خافت للنساء — حتى تبدأ بالطواف."
-        : "Begin reciting the Talbiyah immediately after Niyyah. Continue reciting it — loudly for men, softly for women — until you begin Tawaf."
+        ? "ابدأ بالتلبية فور الإحرام. واستمرّ في ترديدها (بصوت عالٍ للرجال، وبصوت خافت للنساء) حتى تبدأ بالطواف."
+        : "Begin reciting the Talbiyah immediately after Niyyah. Continue reciting it (loudly for men, softly for women) until you begin Tawaf."
     }
     var talbiyahStarted: String    { isArabic ? "✓  بدأتُ بالتلبية"    : "✓  I have started reciting" }
     var talbiyahMarkStarted: String { isArabic ? "سجّل البداية"        : "Mark as started" }
@@ -112,7 +112,7 @@ struct AppStrings {
     var mosqueBold: String  { isArabic ? "اليمنى أولًا"        : "right foot first" }
     var mosquePost: String  { isArabic
         ? ". قل هذا الدعاء عند الدخول. وحين ترى الكعبة للمرة الأولى، قِف وادعُ, فهذه لحظة إجابة الدعاء."
-        : ". Say this dua as you step inside. When you first see the Ka'bah, pause — this is a moment when duas are answered."
+        : ". Say this dua as you step inside. When you first see the Ka'bah, pause: this is a moment when duas are answered."
     }
     var proceedToTawaf: String { isArabic ? "متابعة إلى الطواف ←" : "PROCEED TO TAWAF →" }
 
@@ -158,7 +158,7 @@ struct AppStrings {
         ? "مررتُ بالحجر الأسود وقبلته (أو رفعتُ يمناي باتجاهه)"
         : "I have passed the Black Stone and kissed it (or raised my hand towards it)"
     }
-    var recommendedDhikrPrefix: String { isArabic ? "الأذكار المستحبة — الشوط" : "RECOMMENDED DHIKR — LAP" }
+    var recommendedDhikrPrefix: String { isArabic ? "الأذكار المستحبة: الشوط" : "RECOMMENDED DHIKR: LAP" }
     func showDhikr(_ n: Int) -> String {
         if isArabic {
             let arabic = n == 2 ? "دعائين" : "\(numeral(n)) دعاء"
@@ -176,8 +176,8 @@ struct AppStrings {
     }
 
     var idtibaTitle: String { isArabic
-        ? "سنة الاضطباع — للرجال (الأشواط ١–٣)"
-        : "IDTIBA' — MEN ONLY (LAPS 1–3)"
+        ? "سنة الاضطباع للرجال (الأشواط ١–٣)"
+        : "IDTIBA': MEN ONLY (LAPS 1–3)"
     }
     var idtibaBody: String { isArabic
         ? "أدر رداءك تحت إبطك الأيمن وألقِ طرفيه على كتفك الأيسر، بحيث يبقى كتفك الأيمن مكشوفًا. هذه سنة في الأشواط الثلاثة الأولى. أعد الرداء إلى وضعه الطبيعي قبل صلاة ركعتي المقام."
@@ -196,7 +196,7 @@ struct AppStrings {
         return String(n).compactMap { c in c.wholeNumberValue.map { eastern[$0] } }.joined()
     }
 
-    var tawafCompleteMessage: String { isArabic ? "اكتمل الطواف — تقبّل الله." : "Tawaf complete — may Allah accept it." }
+    var tawafCompleteMessage: String { isArabic ? "اكتمل الطواف. تقبّل الله." : "Tawaf complete. May Allah accept it." }
     var tawafTimesTitle: String      { isArabic ? "أوقات الطواف"                : "Tawaf times" }
     func lapLabel(_ i: Int) -> String { isArabic ? "الشوط \(numeral(i + 1))" : "Lap \(i + 1)" }
 
@@ -211,7 +211,7 @@ struct AppStrings {
     var maqamTitle: String  { isArabic ? "مقام إبراهيم" : "Maqam Ibrahim" }
     var maqamBody: String   { isArabic
         ? "صلِّ ركعتين خلف مقام إبراهيم أو في أي مكان خلفه إن كان مزدحمًا."
-        : "Pray two raka'ah behind Maqam Ibrahim — or anywhere behind it if it is crowded."
+        : "Pray two raka'ah behind Maqam Ibrahim, or anywhere behind it if it is crowded."
     }
     var raka1Pre: String    { isArabic ? "الركعة الأولى: الفاتحة، ثم"  : "First raka'ah: Al-Fatiha, then" }
     var raka1Surah: String  { isArabic ? "سورة الكافرون (١٠٩)"          : "Al-Kafirun (109)" }
@@ -245,9 +245,9 @@ struct AppStrings {
     }
     var endpointLabels: [String] { isArabic
         ? ["وصلتَ إلى المروة.", "عدتَ إلى الصفا.", "وصلتَ إلى المروة.", "عدتَ إلى الصفا.",
-           "وصلتَ إلى المروة.", "عدتَ إلى الصفا.", "وصلتَ إلى المروة — اكتمل السعي."]
+           "وصلتَ إلى المروة.", "عدتَ إلى الصفا.", "وصلتَ إلى المروة. اكتمل السعي."]
         : ["You have reached Marwa.", "You have returned to Safa.", "You have reached Marwa.", "You have returned to Safa.",
-           "You have reached Marwa.", "You have returned to Safa.", "You have reached Marwa — Saʿi is complete."]
+           "You have reached Marwa.", "You have returned to Safa.", "You have reached Marwa. Saʿi is complete."]
     }
     var atCurrentEndpoint: String   { isArabic ? "عند نقطتك الحالية"      : "AT YOUR CURRENT ENDPOINT" }
     var endpointDhikrBody: String   { isArabic ? " استقبل القبلة وردّد (×٣): "   : " Face the Ka'bah and recite (×3):" }
@@ -257,7 +257,7 @@ struct AppStrings {
         : "Being in a state of Wudu' is not required for Sa'i, but is recommended as you may wish to pray optional prayers."
     }
 
-    var saiCompleteMessage: String { isArabic ? "اكتمل السعي — تقبّل الله."  : "Saʿi complete — may Allah accept it." }
+    var saiCompleteMessage: String { isArabic ? "اكتمل السعي. تقبّل الله."  : "Saʿi complete. May Allah accept it." }
     var saiTimesTitle: String      { isArabic ? "أوقات السعي"                 : "Saʿi times" }
     func roundLabel(_ i: Int) -> String { isArabic ? "الشوط \(numeral(i + 1))" : "Round \(i + 1)" }
     var proceedToTahleel: String   { isArabic ? "متابعة إلى التحلّل ←" : "PROCEED TO TAHLEEL →" }
@@ -266,8 +266,8 @@ struct AppStrings {
     var stage5Number: String   { isArabic ? "المرحلة ٥"  : "Stage 5" }
     var stage5Title: String    { isArabic ? "التحلّل"     : "Tahleel" }
     var stage5Subtitle: String { isArabic
-        ? "المرحلة الأخيرة — قصّ الشعر — هكذا يتم التحليل من الإحرام."
-        : "The final act — cutting the hair — marks the end of Ihram."
+        ? "المرحلة الأخيرة: قصّ الشعر. هكذا يتم التحليل من الإحرام."
+        : "The final act: cutting the hair marks the end of Ihram."
     }
     var hairCuttingTitle: String { isArabic ? "قصّ الشعر" : "Hair cutting" }
     var menLabel: String         { isArabic ? "رجال"       : "Men" }
@@ -293,8 +293,8 @@ struct AppStrings {
     var tawafLabel: String       { isArabic ? "الطواف"          : "Tawaf" }
     var saiLabel: String         { isArabic ? "السعي"           : "Saʿi" }
     var totalUmrahLabel: String  { isArabic ? "إجمالي العمرة"   : "Total Umrah" }
-    var tawafLapBreakdown: String  { isArabic ? "الطواف — تفاصيل الأشواط" : "Tawaf — lap breakdown" }
-    var saiRoundBreakdown: String  { isArabic ? "السعي — تفاصيل الأشواط"  : "Saʿi — round breakdown" }
+    var tawafLapBreakdown: String  { isArabic ? "الطواف: تفاصيل الأشواط" : "Tawaf: lap breakdown" }
+    var saiRoundBreakdown: String  { isArabic ? "السعي: تفاصيل الأشواط"  : "Saʿi: round breakdown" }
     var shareSummary: String     { isArabic ? "مشاركة الملخّص"  : "SHARE SUMMARY" }
     var startOverButton: String  { isArabic ? "البدء من جديد"   : "START OVER" }
     var startOverTitle: String   { isArabic ? "البدء من جديد؟"  : "Start over?" }
@@ -341,7 +341,7 @@ struct AppStrings {
     // MARK: - Sa'i jogging note
     var saiJoggingNote: String  { isArabic
         ? "ابحث عن الأضواء الخضراء على سقف المسعى. يُستحب للرجال الهرولة بينها في كل شوط. هذه سنة نبوية فقد أمر النبي ﷺ أصحابه بالإسراع هنا إظهارًا للقوة."
-        : "Look for the green lights on top of the Mas'aa — men are encouraged to jog between them in every round. This is Sunnah: the Prophet ﷺ instructed the Companions to hasten here to show their strength."
+        : "Look for the green lights on top of the Mas'aa. Men are encouraged to jog between them in every round. This is Sunnah: the Prophet ﷺ instructed the Companions to hasten here to show their strength."
     }
 
     // MARK: - About tab
@@ -370,6 +370,6 @@ struct AppStrings {
     var aboutContactMessage: String { isArabic ? "رسالتك"   : "Message" }
     var aboutContactSend: String    { isArabic ? "إرسال"    : "Send" }
     var aboutContactSending: String { isArabic ? "جارٍ الإرسال…" : "Sending…" }
-    var aboutContactSuccess: String { isArabic ? "شكرًا! وصلتنا رسالتك." : "Thank you — your message has been received." }
+    var aboutContactSuccess: String { isArabic ? "شكرًا! وصلتنا رسالتك." : "Thank you. Your message has been received." }
     var aboutContactError: String   { isArabic ? "حدث خطأ. يرجى المحاولة مرة أخرى." : "Something went wrong. Please try again." }
 }

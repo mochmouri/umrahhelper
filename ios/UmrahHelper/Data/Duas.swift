@@ -16,7 +16,7 @@ let niyyah = Dua(
 let talbiyah = Dua(
     arabic: "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ",
     transliteration: "Labbayka Llāhumma labbayk, labbayka lā sharīka laka labbayk, inna l-ḥamda wa-n-ni'mata laka wa-l-mulk, lā sharīka lak.",
-    meaning: "Here I am, O Allah, here I am. Here I am — You have no partner — here I am. Verily all praise, grace and sovereignty belong to You. You have no partner.",
+    meaning: "Here I am, O Allah, here I am. Here I am, You have no partner, here I am. Verily all praise, grace and sovereignty belong to You. You have no partner.",
     source: "Bukhari & Muslim"
 )
 
@@ -42,14 +42,14 @@ let maqamIbrahimAyah = Dua(
 let safaAyah = Dua(
     arabic: "إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا",
     transliteration: "Inna ṣ-Ṣafā wa-l-Marwata min sha'ā'iri-llāh. Fa-man ḥajja l-bayta awi 'tamara fa-lā junāḥa 'alayhi an yaṭṭawwafa bihimā.",
-    meaning: "Indeed, al-Safa and al-Marwa are among the symbols of Allah. So whoever performs Hajj to the House or performs Umrah — there is no blame upon him for walking between them.",
+    meaning: "Indeed, al-Safa and al-Marwa are among the symbols of Allah. So whoever performs Hajj to the House or performs Umrah: there is no blame upon him for walking between them.",
     source: "Quran 2:158"
 )
 
 let safaDhikr = Dua(
     arabic: "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللهُ أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
     transliteration: "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahu l-mulku wa lahu l-ḥamdu wa huwa 'alā kulli shay'in qadīr. Lā ilāha illallāh, anjaza wa'dah, wa naṣara 'abdah, wa hazama l-aḥzāba waḥdah.",
-    meaning: "There is no god but Allah alone, with no partner. To Him belongs all sovereignty and all praise, and He has power over all things. There is no god but Allah — He fulfilled His promise, gave victory to His servant, and defeated the confederates alone.",
+    meaning: "There is no god but Allah alone, with no partner. To Him belongs all sovereignty and all praise, and He has power over all things. There is no god but Allah: He fulfilled His promise, gave victory to His servant, and defeated the confederates alone.",
     source: "Muslim"
 )
 

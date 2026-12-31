@@ -10,7 +10,7 @@ export const adhkarPool: Dua[] = [
     transliteration:
       "Allāhumma innī as'aluka mina l-khayri kullih, 'ājilihi wa ājilih, mā 'alimtu minhu wa mā lam a'lam; wa a'ūdhu bika mina sh-sharri kullih, 'ājilihi wa ājilih, mā 'alimtu minhu wa mā lam a'lam.",
     meaning:
-      'O Allah, I ask You for all good — immediate and future, what I know of it and what I do not know. And I seek refuge in You from all evil — immediate and future, what I know of it and what I do not know.',
+      'O Allah, I ask You for all good, immediate and future, what I know of it and what I do not know. And I seek refuge in You from all evil, immediate and future, what I know of it and what I do not know.',
   },
   {
     arabic:
@@ -36,7 +36,7 @@ export const adhkarPool: Dua[] = [
     transliteration:
       "Allāhumma āti nafsī taqwāhā, zakkihā anta khayru man zakkāhā, innaka waliyyuhā wa mawlāhā.",
     meaning:
-      'O Allah, grant my soul its piety; purify it — You are the best to purify it. You are its Guardian and Master.',
+      'O Allah, grant my soul its piety; purify it, for You are the best to purify it. You are its Guardian and Master.',
   },
   {
     arabic:
@@ -76,7 +76,7 @@ export const adhkarPool: Dua[] = [
     transliteration:
       "Rabbanā lā tu'ākhidhnā in nasīnā aw akhṭa'nā. Rabbanā wa lā taḥmil 'alaynā iṣran kamā ḥamaltahu 'alā lladhīna min qablinā. Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih. Wa'fu 'annā wa ghfir lanā wa rḥamnā. Anta mawlānā fa-nṣurnā 'alā l-qawmi l-kāfirīn.",
     meaning:
-      'Our Lord, do not hold us accountable if we forget or make mistakes. Our Lord, do not place on us a burden like the one You placed on those before us. Our Lord, do not burden us beyond what we can bear. Pardon us, forgive us, and have mercy on us. You are our Protector — give us victory over the disbelieving people.',
+      'Our Lord, do not hold us accountable if we forget or make mistakes. Our Lord, do not place on us a burden like the one You placed on those before us. Our Lord, do not burden us beyond what we can bear. Pardon us, forgive us, and have mercy on us. You are our Protector; give us victory over the disbelieving people.',
     source: 'Quran 2:286',
   },
   {
@@ -85,7 +85,7 @@ export const adhkarPool: Dua[] = [
     transliteration:
       "Rabbanā lā tuzigh qulūbanā ba'da idh hadaytanā wa hab lanā min ladunka raḥmah, innaka anta l-Wahhāb.",
     meaning:
-      'Our Lord, do not let our hearts deviate after You have guided us. Grant us mercy from Yourself — indeed, You are the Bestower.',
+      'Our Lord, do not let our hearts deviate after You have guided us. Grant us mercy from Yourself, for You are the Bestower.',
     source: 'Quran 3:8',
   },
   {
@@ -116,7 +116,7 @@ export const adhkarPool: Dua[] = [
     transliteration:
       "Allāhumma ghfir lī mā qaddamtu wa mā akhkhartu wa mā asrartu wa mā a'lantu wa mā asraftu wa mā anta a'lamu bihi minnī.",
     meaning:
-      'O Allah, forgive me for what I have done and what I have yet to do, what I have concealed and what I have revealed, what I have exceeded in — and what You know of me better than I know myself.',
+      'O Allah, forgive me for what I have done and what I have yet to do, what I have concealed and what I have revealed, what I have exceeded in, and what You know of me better than I know myself.',
   },
   {
     arabic: 'اللَّهُمَّ زِدْنَا إِيمَاناً وَيَقِيناً وَفِقْهاً',
@@ -146,9 +146,9 @@ export const adhkarPool: Dua[] = [
     arabic:
       'اللَّهُمَّ رَبَّ جِبْرِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ',
     transliteration:
-      "Allāhumma Rabba Jibrīla wa Mīkā'īla wa Isrāfīl, Fāṭira s-samāwāti wa l-arḍ, 'Ālima l-ghaybi wa sh-shahādah — ihdinī li-mā khtulifā fīhi mina l-ḥaqqi bi-idhnlik, innaka tahdī man tashā'u ilā ṣirāṭin mustaqīm.",
+      "Allāhumma Rabba Jibrīla wa Mīkā'īla wa Isrāfīl, Fāṭira s-samāwāti wa l-arḍ, 'Ālima l-ghaybi wa sh-shahādah, ihdinī li-mā khtulifā fīhi mina l-ḥaqqi bi-idhnlik, innaka tahdī man tashā'u ilā ṣirāṭin mustaqīm.",
     meaning:
-      'O Allah, Lord of Jibril, Mika\'il, and Israfil — Creator of the heavens and the earth, Knower of the unseen and the seen — guide me through what has been disputed of truth, by Your leave. You guide whomever You will to a straight path.',
+      'O Allah, Lord of Jibril, Mika\'il, and Israfil, Creator of the heavens and the earth, Knower of the unseen and the seen: guide me through what has been disputed of truth, by Your leave. You guide whomever You will to a straight path.',
   },
   {
     arabic:
