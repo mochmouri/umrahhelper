@@ -261,7 +261,7 @@ export function buildShareText(session: UmrahSession): string {
   const rounds = saiDurations.map((d, i) => `  Round ${i + 1}: ${formatDuration(d)}`).join('\n')
 
   return [
-    `🕋 Umrah — ${formatDuration(umrahTotal)}`,
+    `🕋 Umrah: ${formatDuration(umrahTotal)}`,
     `Tawaf: ${formatDuration(tawafTotal)} | Saʿi: ${formatDuration(saiTotal)}`,
     '',
     'Tawaf laps:',

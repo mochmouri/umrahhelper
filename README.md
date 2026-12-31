@@ -1,4 +1,4 @@
-# دليل العُمرة — Umrah Helper
+# Umrah Helper | دليل العُمرة
 
 A step-by-step Umrah companion for iOS and the web, built by a Muslim for Muslims.
 

@@ -38,7 +38,7 @@ export function DuaBlock({ arabic, transliteration, meaning, source, compact = f
           className="font-sans text-xs text-muted text-left"
           style={{ textAlign: 'left', direction: 'ltr', unicodeBidi: 'isolate' }}
         >
-          — {source}
+          · {source}
         </p>
       )}
     </div>
