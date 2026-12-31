@@ -22,7 +22,7 @@ export function AboutView() {
 
   const handleShare = async () => {
     if (navigator.share) {
-      try { await navigator.share({ title: 'Umrati', url: APP_URL }) } catch { /* cancelled */ }
+      try { await navigator.share({ title: 'Umrah Helper', url: APP_URL }) } catch { /* cancelled */ }
     } else {
       await navigator.clipboard.writeText(APP_URL)
       setShareCopied(true)

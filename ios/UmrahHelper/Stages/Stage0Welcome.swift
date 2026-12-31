@@ -14,7 +14,7 @@ struct Stage0Welcome: View {
                     Spacer(minLength: 40)
 
                     VStack(spacing: 10) {
-                        Text("عُمرتي")
+                        Text("دَلِيلُ الْعُمْرَة")
                             .font(.system(size: 44))
                             .foregroundColor(.ink)
                             .frame(maxWidth: .infinity, alignment: .center)
